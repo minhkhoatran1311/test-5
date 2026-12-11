@@ -1,0 +1,66 @@
+:root {
+  --accent-color: #0d6efd;
+  --card-radius: 0.75rem;
+}
+
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 8px;
+  background: var(--accent-color);
+  color: #ffffff;
+  padding: 8px 12px;
+  z-index: 2000;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 8px;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, rgba(13, 110, 253, 0.08), rgba(111, 66, 193, 0.08));
+}
+
+.hero-subtitle {
+  max-width: 640px;
+}
+
+.project-card {
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12);
+}
+
+.carousel-wrapper {
+  max-width: 820px;
+}
+
+.carousel-img {
+  height: 400px;
+  object-fit: cover;
+}
+
+.contact-form {
+  max-width: 520px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+@media (max-width: 767px) {
+  .carousel-img {
+    height: 240px;
+  }
+}
